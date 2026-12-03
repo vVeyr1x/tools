@@ -1,213 +1,44 @@
 Playwright started
 Launching browser (Headless)...
-Loading areas.json...
-Loaded 877 areas.
-Sale crawl areas: 877
-Group: east (3/877 areas)
-========== Kildare (County) ==========
-https://www.daft.ie/property-for-sale/kildare
-Property for Sale in Kildare (County) | Daft.ie
-Kildare (County) loaded.
-Current URL: https://www.daft.ie/property-for-sale/kildare
-Kildare (County): __NEXT_DATA__ = 1
-Kildare (County): Total pages: 24
-Kildare (County) Page 1: Found 20 listings
-Page 2/24
-Kildare (County) Page 2: Found 20 listings
-Page 3/24
-Kildare (County) Page 3: Found 20 listings
-Page 4/24
-Kildare (County) Page 4: Found 20 listings
-Page 5/24
-Kildare (County) Page 5: Found 20 listings
-Kildare (County): Cooling down 10 seconds...
-Page 6/24
-Kildare (County) Page 6: Found 20 listings
-Page 7/24
-Kildare (County) Page 7: Found 20 listings
-Page 8/24
-Kildare (County) Page 8: Found 20 listings
-Page 9/24
-Kildare (County) Page 9: Found 20 listings
-Page 10/24
-Kildare (County) Page 10: Found 20 listings
-Kildare (County): Cooling down 10 seconds...
-Page 11/24
-Kildare (County) Page 11: Found 20 listings
-Page 12/24
-Kildare (County) Page 12: Found 20 listings
-Page 13/24
-Kildare (County) Page 13: Found 20 listings
-Page 14/24
-Kildare (County) Page 14: Found 20 listings
-Page 15/24
-Kildare (County) Page 15: Found 20 listings
-Kildare (County): Cooling down 10 seconds...
-Page 16/24
-Kildare (County) Page 16: Found 20 listings
-Page 17/24
-Kildare (County) Page 17: Found 20 listings
-Page 18/24
-Kildare (County) Page 18: Found 20 listings
-Page 19/24
-Kildare (County) Page 19: Found 20 listings
-Page 20/24
-Kildare (County) Page 20: Found 20 listings
-Kildare (County): Cooling down 10 seconds...
-Page 21/24
-Kildare (County) Page 21: Found 20 listings
-Page 22/24
-Kildare (County) Page 22: Found 20 listings
-Page 23/24
-Kildare (County) Page 23: Found 20 listings
-Page 24/24
-Page 24 retry 1/3
-Kildare (County) Page 24: Found 17 listings
-💾 断点已保存（1/3 个区域，477 条）
-========== Meath (County) ==========
-https://www.daft.ie/property-for-sale/meath
-Property for Sale in Meath (County) | Daft.ie
-Meath (County) loaded.
-Current URL: https://www.daft.ie/property-for-sale/meath
-Meath (County): __NEXT_DATA__ = 1
-Meath (County): Total pages: 24
-Meath (County) Page 1: Found 20 listings
-Page 2/24
-Meath (County) Page 2: Found 20 listings
-Page 3/24
-Meath (County) Page 3: Found 20 listings
-Page 4/24
-Meath (County) Page 4: Found 20 listings
-Page 5/24
-Meath (County) Page 5: Found 20 listings
-Meath (County): Cooling down 10 seconds...
-Page 6/24
-Meath (County) Page 6: Found 20 listings
-Page 7/24
-Meath (County) Page 7: Found 20 listings
-Page 8/24
-Meath (County) Page 8: Found 20 listings
-Page 9/24
-Meath (County) Page 9: Found 20 listings
-Page 10/24
-Meath (County) Page 10: Found 20 listings
-Meath (County): Cooling down 10 seconds...
-Page 11/24
-Meath (County) Page 11: Found 20 listings
-Page 12/24
-Meath (County) Page 12: Found 20 listings
-Page 13/24
-Meath (County) Page 13: Found 20 listings
-Page 14/24
-Page 14 retry 1/3
-Meath (County) Page 14: Found 20 listings
-Page 15/24
-Meath (County) Page 15: Found 20 listings
-Meath (County): Cooling down 10 seconds...
-Page 16/24
-Meath (County) Page 16: Found 20 listings
-Page 17/24
-Meath (County) Page 17: Found 20 listings
-Page 18/24
-Meath (County) Page 18: Found 20 listings
-Page 19/24
-Meath (County) Page 19: Found 20 listings
-Page 20/24
-Meath (County) Page 20: Found 20 listings
-Meath (County): Cooling down 10 seconds...
-Page 21/24
-Meath (County) Page 21: Found 20 listings
-Page 22/24
-Meath (County) Page 22: Found 20 listings
-Page 23/24
-Meath (County) Page 23: Found 20 listings
-Page 24/24
-Meath (County) Page 24: Found 8 listings
-💾 断点已保存（2/3 个区域，945 条）
-========== Wicklow (County) ==========
-https://www.daft.ie/property-for-sale/wicklow
-Property for Sale in Wicklow (County) | Daft.ie
-Wicklow (County) loaded.
-Current URL: https://www.daft.ie/property-for-sale/wicklow
-Wicklow (County): __NEXT_DATA__ = 1
-Wicklow (County): Total pages: 25
-Wicklow (County) Page 1: Found 20 listings
-Page 2/25
-Wicklow (County) Page 2: Found 20 listings
-Page 3/25
-Wicklow (County) Page 3: Found 20 listings
-Page 4/25
-Page 4 retry 1/3
-Wicklow (County) Page 4: Found 20 listings
-Page 5/25
-Wicklow (County) Page 5: Found 20 listings
-Wicklow (County): Cooling down 10 seconds...
-Page 6/25
-Wicklow (County) Page 6: Found 20 listings
-Page 7/25
-Wicklow (County) Page 7: Found 20 listings
-Page 8/25
-Wicklow (County) Page 8: Found 20 listings
-Page 9/25
-Wicklow (County) Page 9: Found 20 listings
-Page 10/25
-Wicklow (County) Page 10: Found 20 listings
-Wicklow (County): Cooling down 10 seconds...
-Page 11/25
-Wicklow (County) Page 11: Found 20 listings
-Page 12/25
-Wicklow (County) Page 12: Found 20 listings
-Page 13/25
-Wicklow (County) Page 13: Found 20 listings
-Page 14/25
-Wicklow (County) Page 14: Found 20 listings
-Page 15/25
-Wicklow (County) Page 15: Found 20 listings
-Wicklow (County): Cooling down 10 seconds...
-Page 16/25
-Wicklow (County) Page 16: Found 20 listings
-Page 17/25
-Wicklow (County) Page 17: Found 20 listings
-Page 18/25
-Wicklow (County) Page 18: Found 20 listings
-Page 19/25
-Page 19 retry 1/3
-Wicklow (County) Page 19: Found 20 listings
-Page 20/25
-Wicklow (County) Page 20: Found 20 listings
-Wicklow (County): Cooling down 10 seconds...
-Page 21/25
-Wicklow (County) Page 21: Found 20 listings
-Page 22/25
-Wicklow (County) Page 22: Found 20 listings
-Page 23/25
-Wicklow (County) Page 23: Found 20 listings
-Page 24/25
-Wicklow (County) Page 24: Found 20 listings
-Page 25/25
-Wicklow (County) Page 25: Found 10 listings
-💾 断点已保存（3/3 个区域，1435 条）
-✔ 结果检查通过：有数据区域 3/3，房源 1435 条
-✔ daft-sale-east.json: 本轮覆盖 3/3 个区域（完整），写入 1435 条，保留未覆盖区域旧数据 0 条
-Area Statistics:
-Kildare (County): 477
-Meath (County): 468
-Wicklow (County): 490
-========== Summary ==========
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
 
-Elapsed: 10m 30s
-Average: 8.63 sec/page
+browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     npx playwright install                                 ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+    at /home/runner/work/tools/tools/scripts/scrape-daft.js:86:36
+    at Object.<anonymous> (/home/runner/work/tools/tools/scripts/scrape-daft.js:970:3) {
+  log: [],
+  name: 'Error'
+}
 
-Areas: 3
-Pages crawled: 73
-Empty areas: 0
-Total listings: 1435
-Duplicates removed: 0
-Unique properties: 1435
-✔ Saved 1435 properties
-📄 data/daft/sale/daft-sale-east.json
-📄 /home/runner/work/tools/tools/data/daft/sale/crawl-summary-sale-east.json
-✔ crawl-summary-sale-east.json updated
-✔ 断点已清除
-✔ 整组完成：已写完成标记（后面几轮会自动跳过）
-All pages completed successfully.
+Node.js v22.23.5
+Playwright started
+Launching browser (Headless)...
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     npx playwright install                                 ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+    at /home/runner/work/tools/tools/scripts/scrape-daft.js:86:36
+    at Object.<anonymous> (/home/runner/work/tools/tools/scripts/scrape-daft.js:970:3) {
+  log: [],
+  name: 'Error'
+}
+
+Node.js v22.23.5
