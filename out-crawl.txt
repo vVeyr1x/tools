@@ -1,387 +1,245 @@
 Playwright started
 Launching browser (Headless)...
-Loading rent-areas.json...
-Group: ireland
-Areas: 25
-Loaded 25 areas.
-========== Carlow (County) ==========
-https://www.daft.ie/property-for-rent/carlow
-Property to Rent in Carlow (County) | Daft.ie
-Carlow (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/carlow
-Carlow (County): __NEXT_DATA__ = 1
-Carlow (County): Total pages: 2
-Carlow (County) Page 1: Found 20 listings
+Loading areas.json...
+Loaded 877 areas.
+Sale crawl areas: 877
+Group: dublin1 (11/877 areas)
+========== Dublin 1, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-1-dublin
+Property for Sale in Dublin 1, Dublin | Daft.ie
+Dublin 1, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-1-dublin
+Dublin 1, Dublin: __NEXT_DATA__ = 1
+Dublin 1, Dublin: Total pages: 5
+Dublin 1, Dublin Page 1: Found 20 listings
+Page 2/5
+Dublin 1, Dublin Page 2: Found 20 listings
+Page 3/5
+Dublin 1, Dublin Page 3: Found 20 listings
+Page 4/5
+Dublin 1, Dublin Page 4: Found 20 listings
+Page 5/5
+Dublin 1, Dublin Page 5: Found 8 listings
+💾 断点已保存（1/11 个区域，88 条）
+========== Dublin 10, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-10-dublin
+Property for Sale in Dublin 10, Dublin | Daft.ie
+Dublin 10, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-10-dublin
+Dublin 10, Dublin: __NEXT_DATA__ = 1
+Dublin 10, Dublin: Total pages: 2
+Dublin 10, Dublin Page 1: Found 20 listings
 Page 2/2
-Carlow (County) Page 2: Found 16 listings
-💾 断点已保存（1/25 个区域，36 条）
-========== Cavan (County) ==========
-https://www.daft.ie/property-for-rent/cavan
-Property to Rent in Cavan (County) | Daft.ie
-Cavan (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/cavan
-Cavan (County): __NEXT_DATA__ = 1
-Cavan (County): Total pages: 2
-Cavan (County) Page 1: Found 20 listings
-Page 2/2
-Cavan (County) Page 2: Found 2 listings
-💾 断点已保存（2/25 个区域，58 条）
-========== Clare (County) ==========
-https://www.daft.ie/property-for-rent/clare
-Property to Rent in Clare (County) | Daft.ie
-Clare (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/clare
-Clare (County): __NEXT_DATA__ = 1
-Clare (County): Total pages: 2
-Clare (County) Page 1: Found 20 listings
-Page 2/2
-Clare (County) Page 2: Found 3 listings
-💾 断点已保存（3/25 个区域，81 条）
-========== Cork (County) ==========
-https://www.daft.ie/property-for-rent/cork
-Property to Rent in Cork (County) | Daft.ie
-Cork (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/cork
-Cork (County): __NEXT_DATA__ = 1
-Cork (County): Total pages: 12
-Cork (County) Page 1: Found 20 listings
-Page 2/12
-Cork (County) Page 2: Found 20 listings
-Page 3/12
-Cork (County) Page 3: Found 20 listings
-Page 4/12
-Page 4 retry 1/3
-Cork (County) Page 4: Found 20 listings
-Page 5/12
-Cork (County) Page 5: Found 20 listings
-Cork (County): Cooling down 10 seconds...
-Page 6/12
-Cork (County) Page 6: Found 20 listings
-Page 7/12
-Cork (County) Page 7: Found 20 listings
-Page 8/12
-Cork (County) Page 8: Found 20 listings
-Page 9/12
-Cork (County) Page 9: Found 20 listings
-Page 10/12
-Cork (County) Page 10: Found 20 listings
-Cork (County): Cooling down 10 seconds...
-Page 11/12
-Cork (County) Page 11: Found 20 listings
-Page 12/12
-Cork (County) Page 12: Found 10 listings
-💾 断点已保存（4/25 个区域，311 条）
-========== Donegal (County) ==========
-https://www.daft.ie/property-for-rent/donegal
-Property to Rent in Donegal (County) | Daft.ie
-Donegal (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/donegal
-Donegal (County): __NEXT_DATA__ = 1
-Donegal (County): Total pages: 2
-Donegal (County) Page 1: Found 20 listings
-Page 2/2
-Donegal (County) Page 2: Found 11 listings
-💾 断点已保存（5/25 个区域，342 条）
-========== Galway (County) ==========
-https://www.daft.ie/property-for-rent/galway
-Property to Rent in Galway (County) | Daft.ie
-Galway (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/galway
-Galway (County): __NEXT_DATA__ = 1
-Galway (County): Total pages: 7
-Galway (County) Page 1: Found 20 listings
-Page 2/7
-Page 2 retry 1/3
-Galway (County) Page 2: Found 20 listings
-Page 3/7
-Galway (County) Page 3: Found 20 listings
-Page 4/7
-Galway (County) Page 4: Found 20 listings
-Page 5/7
-Galway (County) Page 5: Found 20 listings
-Galway (County): Cooling down 10 seconds...
-Page 6/7
-Galway (County) Page 6: Found 20 listings
-Page 7/7
-Galway (County) Page 7: Found 20 listings
-💾 断点已保存（6/25 个区域，482 条）
-========== Kerry (County) ==========
-https://www.daft.ie/property-for-rent/kerry
-Property to Rent in Kerry (County) | Daft.ie
-Kerry (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/kerry
-Kerry (County): __NEXT_DATA__ = 1
-Kerry (County): Total pages: 2
-Kerry (County) Page 1: Found 20 listings
-Page 2/2
-Kerry (County) Page 2: Found 16 listings
-💾 断点已保存（7/25 个区域，518 条）
-========== Kildare (County) ==========
-https://www.daft.ie/property-for-rent/kildare
-Property to Rent in Kildare (County) | Daft.ie
-Kildare (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/kildare
-Kildare (County): __NEXT_DATA__ = 1
-Kildare (County): Total pages: 6
-Kildare (County) Page 1: Found 20 listings
+Dublin 10, Dublin Page 2: Found 4 listings
+💾 断点已保存（2/11 个区域，112 条）
+========== Dublin 2, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-2-dublin
+Property for Sale in Dublin 2, Dublin | Daft.ie
+Dublin 2, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-2-dublin
+Dublin 2, Dublin: __NEXT_DATA__ = 1
+Dublin 2, Dublin: Total pages: 3
+Dublin 2, Dublin Page 1: Found 20 listings
+Page 2/3
+Dublin 2, Dublin Page 2: Found 20 listings
+Page 3/3
+Dublin 2, Dublin Page 3: Found 12 listings
+💾 断点已保存（3/11 个区域，161 条）
+========== Dublin 3, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-3-dublin
+Property for Sale in Dublin 3, Dublin | Daft.ie
+Dublin 3, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-3-dublin
+Dublin 3, Dublin: __NEXT_DATA__ = 1
+Dublin 3, Dublin: Total pages: 6
+Dublin 3, Dublin Page 1: Found 20 listings
 Page 2/6
-Kildare (County) Page 2: Found 20 listings
+Page 2 retry 1/3
+Dublin 3, Dublin Page 2: Found 20 listings
 Page 3/6
-Kildare (County) Page 3: Found 20 listings
+Dublin 3, Dublin Page 3: Found 20 listings
 Page 4/6
-Page 4 retry 1/3
-Kildare (County) Page 4: Found 20 listings
+Dublin 3, Dublin Page 4: Found 20 listings
 Page 5/6
-Kildare (County) Page 5: Found 20 listings
-Kildare (County): Cooling down 10 seconds...
+Dublin 3, Dublin Page 5: Found 20 listings
+Dublin 3, Dublin: Cooling down 10 seconds...
 Page 6/6
-Kildare (County) Page 6: Found 16 listings
-💾 断点已保存（8/25 个区域，633 条）
-========== Kilkenny (County) ==========
-https://www.daft.ie/property-for-rent/kilkenny
-Property to Rent in Kilkenny (County) | Daft.ie
-Kilkenny (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/kilkenny
-Kilkenny (County): __NEXT_DATA__ = 1
-Kilkenny (County): Total pages: 1
-Kilkenny (County) Page 1: Found 15 listings
-💾 断点已保存（9/25 个区域，648 条）
-========== Laois (County) ==========
-https://www.daft.ie/property-for-rent/laois
-Property to Rent in Laois (County) | Daft.ie
-Laois (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/laois
-Laois (County): __NEXT_DATA__ = 1
-Laois (County): Total pages: 2
-Laois (County) Page 1: Found 20 listings
-Page 2/2
-Laois (County) Page 2: Found 2 listings
-💾 断点已保存（10/25 个区域，670 条）
-========== Leitrim (County) ==========
-https://www.daft.ie/property-for-rent/leitrim
-Property to Rent in Leitrim (County) | Daft.ie
-Leitrim (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/leitrim
-Leitrim (County): __NEXT_DATA__ = 1
-Leitrim (County): Total pages: 1
-Leitrim (County) Page 1: Found 7 listings
-💾 断点已保存（11/25 个区域，677 条）
-========== Limerick (County) ==========
-https://www.daft.ie/property-for-rent/limerick
-Property to Rent in Limerick (County) | Daft.ie
-Limerick (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/limerick
-Limerick (County): __NEXT_DATA__ = 1
-Limerick (County): Total pages: 4
-Limerick (County) Page 1: Found 20 listings
-Page 2/4
-Limerick (County) Page 2: Found 20 listings
-Page 3/4
-Limerick (County) Page 3: Found 20 listings
-Page 4/4
-Limerick (County) Page 4: Found 18 listings
-💾 断点已保存（12/25 个区域，755 条）
-========== Longford (County) ==========
-https://www.daft.ie/property-for-rent/longford
-Property to Rent in Longford (County) | Daft.ie
-Longford (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/longford
-Longford (County): __NEXT_DATA__ = 1
-Longford (County): Total pages: 1
-Longford (County) Page 1: Found 10 listings
-💾 断点已保存（13/25 个区域，765 条）
-========== Louth (County) ==========
-https://www.daft.ie/property-for-rent/louth?__cf_chl_rt_tk=CpCXo2RKqYLHvPa5EIoFcieEwrXetSUfY1q01MniAQYvBQBnqqZgHR9zS-_DbeXJ3VdKd1dF8HeuMiX5BeIMHwoxvpoIYoRDrVj_BgTQ6kikTmJ1peAcaGrmwG_COmlFKSi37mfM0c5gmNyP
+Dublin 3, Dublin Page 6: Found 20 listings
+💾 断点已保存（4/11 个区域，277 条）
+========== Dublin 4, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-4-dublin
+Property for Sale in Dublin 4, Dublin | Daft.ie
+Dublin 4, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-4-dublin
+Dublin 4, Dublin: __NEXT_DATA__ = 1
+Dublin 4, Dublin: Total pages: 9
+Dublin 4, Dublin Page 1: Found 20 listings
+Page 2/9
+Dublin 4, Dublin Page 2: Found 20 listings
+Page 3/9
+Dublin 4, Dublin Page 3: Found 20 listings
+Page 4/9
+Dublin 4, Dublin Page 4: Found 20 listings
+Page 5/9
+Dublin 4, Dublin Page 5: Found 20 listings
+Dublin 4, Dublin: Cooling down 10 seconds...
+Page 6/9
+Dublin 4, Dublin Page 6: Found 20 listings
+Page 7/9
+Dublin 4, Dublin Page 7: Found 20 listings
+Page 8/9
+Dublin 4, Dublin Page 8: Found 20 listings
+Page 9/9
+Dublin 4, Dublin Page 9: Found 3 listings
+💾 断点已保存（5/11 个区域，435 条）
+========== Dublin 5, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-5-dublin?__cf_chl_rt_tk=Cp8LMLFcKZF13Jlyl9lW_FL_N3sy0m7fQQPV3B8EoaBC5SfmNP2UU98WFchFLV0DWg5Q0URsBMbxuIA36oNu2-qsDGm3ZJZxBdB2vbUFJGB8F8Cwc8SwjFtKx11_tTHRh-mDKDDCWpahlzWb
 Security Check | Daft
 Cloudflare challenge...
-After reload: Property to Rent in Louth (County) | Daft.ie
-Louth (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/louth
-Louth (County): __NEXT_DATA__ = 1
-Louth (County): Total pages: 3
-Louth (County) Page 1: Found 20 listings
-Page 2/3
-Louth (County) Page 2: Found 20 listings
-Page 3/3
-Louth (County) Page 3: Found 19 listings
-💾 断点已保存（14/25 个区域，824 条）
-========== Mayo (County) ==========
-https://www.daft.ie/property-for-rent/mayo
-Property to Rent in Mayo (County) | Daft.ie
-Mayo (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/mayo
-Mayo (County): __NEXT_DATA__ = 1
-Mayo (County): Total pages: 2
-Mayo (County) Page 1: Found 20 listings
-Page 2/2
-Mayo (County) Page 2: Found 8 listings
-💾 断点已保存（15/25 个区域，852 条）
-========== Meath (County) ==========
-https://www.daft.ie/property-for-rent/meath?__cf_chl_rt_tk=CrbbaX7lIiC3TCNA5QDOfmMjiu0G-aRKGXKKmGzjw_siIFmAL4B_vtJHHvmbZG40gczJfrNElbmbw3H44Quk5ZeYyaqYDQ5Lu_Q-wINWrq3K4M358ovD7cUZWta4qxeBlkP9eL4M8H5IB8BP
-Security Check | Daft
-Cloudflare challenge...
-After reload: Property to Rent in Meath (County) | Daft.ie
-Meath (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/meath
-Meath (County): __NEXT_DATA__ = 1
-Meath (County): Total pages: 4
-Meath (County) Page 1: Found 20 listings
+After reload: Property for Sale in Dublin 5, Dublin | Daft.ie
+Dublin 5, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-5-dublin
+Dublin 5, Dublin: __NEXT_DATA__ = 1
+Dublin 5, Dublin: Total pages: 4
+Dublin 5, Dublin Page 1: Found 20 listings
 Page 2/4
-Meath (County) Page 2: Found 20 listings
+Dublin 5, Dublin Page 2: Found 20 listings
 Page 3/4
-Meath (County) Page 3: Found 20 listings
+Dublin 5, Dublin Page 3: Found 20 listings
 Page 4/4
-Meath (County) Page 4: Found 1 listings
-💾 断点已保存（16/25 个区域，913 条）
-========== Monaghan (County) ==========
-https://www.daft.ie/property-for-rent/monaghan
-Property to Rent in Monaghan (County) | Daft.ie
-Monaghan (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/monaghan
-Monaghan (County): __NEXT_DATA__ = 1
-Monaghan (County): Total pages: 1
-Monaghan (County) Page 1: Found 13 listings
-💾 断点已保存（17/25 个区域，926 条）
-========== Offaly (County) ==========
-https://www.daft.ie/property-for-rent/offaly
-Property to Rent in Offaly (County) | Daft.ie
-Offaly (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/offaly
-Offaly (County): __NEXT_DATA__ = 1
-Offaly (County): Total pages: 1
-Offaly (County) Page 1: Found 10 listings
-💾 断点已保存（18/25 个区域，936 条）
-========== Roscommon (County) ==========
-https://www.daft.ie/property-for-rent/roscommon
-Property to Rent in Roscommon (County) | Daft.ie
-Roscommon (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/roscommon
-Roscommon (County): __NEXT_DATA__ = 1
-Roscommon (County): Total pages: 2
-Roscommon (County) Page 1: Found 20 listings
-Page 2/2
-Page 2 retry 1/3
-Roscommon (County) Page 2: Found 2 listings
-💾 断点已保存（19/25 个区域，958 条）
-========== Sligo (County) ==========
-https://www.daft.ie/property-for-rent/sligo
-Property to Rent in Sligo (County) | Daft.ie
-Sligo (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/sligo
-Sligo (County): __NEXT_DATA__ = 1
-Sligo (County): Total pages: 2
-Sligo (County) Page 1: Found 20 listings
-Page 2/2
-Sligo (County) Page 2: Found 4 listings
-💾 断点已保存（20/25 个区域，982 条）
-========== Tipperary (County) ==========
-https://www.daft.ie/property-for-rent/tipperary
-Property to Rent in Tipperary (County) | Daft.ie
-Tipperary (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/tipperary
-Tipperary (County): __NEXT_DATA__ = 1
-Tipperary (County): Total pages: 2
-Tipperary (County) Page 1: Found 20 listings
-Page 2/2
-Tipperary (County) Page 2: Found 11 listings
-💾 断点已保存（21/25 个区域，1013 条）
-========== Waterford (County) ==========
-https://www.daft.ie/property-for-rent/waterford
-Property to Rent in Waterford (County) | Daft.ie
-Waterford (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/waterford
-Waterford (County): __NEXT_DATA__ = 1
-Waterford (County): Total pages: 3
-Waterford (County) Page 1: Found 20 listings
+Dublin 5, Dublin Page 4: Found 19 listings
+💾 断点已保存（6/11 个区域，511 条）
+========== Dublin 6, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-6-dublin
+Property for Sale in Dublin 6, Dublin | Daft.ie
+Dublin 6, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-6-dublin
+Dublin 6, Dublin: __NEXT_DATA__ = 1
+Dublin 6, Dublin: Total pages: 6
+Dublin 6, Dublin Page 1: Found 20 listings
+Page 2/6
+Dublin 6, Dublin Page 2: Found 20 listings
+Page 3/6
+Dublin 6, Dublin Page 3: Found 20 listings
+Page 4/6
+Dublin 6, Dublin Page 4: Found 20 listings
+Page 5/6
+Dublin 6, Dublin Page 5: Found 20 listings
+Dublin 6, Dublin: Cooling down 10 seconds...
+Page 6/6
+Dublin 6, Dublin Page 6: Found 15 listings
+💾 断点已保存（7/11 个区域，617 条）
+========== Dublin 6W, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-6w-dublin
+Property for Sale in Dublin 6W, Dublin | Daft.ie
+Dublin 6W, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-6w-dublin
+Dublin 6W, Dublin: __NEXT_DATA__ = 1
+Dublin 6W, Dublin: Total pages: 3
+Dublin 6W, Dublin Page 1: Found 20 listings
 Page 2/3
-Waterford (County) Page 2: Found 20 listings
+Dublin 6W, Dublin Page 2: Found 20 listings
 Page 3/3
-Waterford (County) Page 3: Found 3 listings
-💾 断点已保存（22/25 个区域，1056 条）
-========== Westmeath (County) ==========
-https://www.daft.ie/property-for-rent/westmeath
-Property to Rent in Westmeath (County) | Daft.ie
-Westmeath (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/westmeath
-Westmeath (County): __NEXT_DATA__ = 1
-Westmeath (County): Total pages: 2
-Westmeath (County) Page 1: Found 20 listings
-Page 2/2
-Westmeath (County) Page 2: Found 20 listings
-💾 断点已保存（23/25 个区域，1096 条）
-========== Wexford (County) ==========
-https://www.daft.ie/property-for-rent/wexford
-Property to Rent in Wexford (County) | Daft.ie
-Wexford (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/wexford
-Wexford (County): __NEXT_DATA__ = 1
-Wexford (County): Total pages: 4
-Wexford (County) Page 1: Found 20 listings
-Page 2/4
-Page 2 retry 1/3
-Wexford (County) Page 2: Found 20 listings
-Page 3/4
-Wexford (County) Page 3: Found 20 listings
-Page 4/4
-Wexford (County) Page 4: Found 4 listings
-💾 断点已保存（24/25 个区域，1160 条）
-========== Wicklow (County) ==========
-https://www.daft.ie/property-for-rent/wicklow
-Property to Rent in Wicklow (County) | Daft.ie
-Wicklow (County) loaded.
-Current URL: https://www.daft.ie/property-for-rent/wicklow
-Wicklow (County): __NEXT_DATA__ = 1
-Wicklow (County): Total pages: 3
-Wicklow (County) Page 1: Found 20 listings
-Page 2/3
-Wicklow (County) Page 2: Found 20 listings
-Page 3/3
-Wicklow (County) Page 3: Found 19 listings
-💾 断点已保存（25/25 个区域，1219 条）
-✔ 结果检查通过：有数据区域 25/25，房源 1219 条
-✔ daft-rent-ireland.json: 本轮覆盖 25/25 个区域（完整），写入 1341 条，保留未覆盖区域旧数据 122 条
-总库合并：保留其它分区 1186 条，保留本分区未覆盖区域 0 条
-✔ Updated daft-rent.json (2524 properties)
+Dublin 6W, Dublin Page 3: Found 9 listings
+💾 断点已保存（8/11 个区域，655 条）
+========== Dublin 7, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-7-dublin
+Property for Sale in Dublin 7, Dublin | Daft.ie
+Dublin 7, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-7-dublin
+Dublin 7, Dublin: __NEXT_DATA__ = 1
+Dublin 7, Dublin: Total pages: 7
+Dublin 7, Dublin Page 1: Found 20 listings
+Page 2/7
+Dublin 7, Dublin Page 2: Found 20 listings
+Page 3/7
+Dublin 7, Dublin Page 3: Found 20 listings
+Page 4/7
+Page 4 retry 1/3
+Dublin 7, Dublin Page 4: Found 20 listings
+Page 5/7
+Dublin 7, Dublin Page 5: Found 20 listings
+Dublin 7, Dublin: Cooling down 10 seconds...
+Page 6/7
+Dublin 7, Dublin Page 6: Found 20 listings
+Page 7/7
+Dublin 7, Dublin Page 7: Found 10 listings
+💾 断点已保存（9/11 个区域，773 条）
+========== Dublin 8, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-8-dublin
+Property for Sale in Dublin 8, Dublin | Daft.ie
+Dublin 8, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-8-dublin
+Dublin 8, Dublin: __NEXT_DATA__ = 1
+Dublin 8, Dublin: Total pages: 8
+Dublin 8, Dublin Page 1: Found 20 listings
+Page 2/8
+Dublin 8, Dublin Page 2: Found 20 listings
+Page 3/8
+Dublin 8, Dublin Page 3: Found 20 listings
+Page 4/8
+Dublin 8, Dublin Page 4: Found 20 listings
+Page 5/8
+Dublin 8, Dublin Page 5: Found 20 listings
+Dublin 8, Dublin: Cooling down 10 seconds...
+Page 6/8
+Dublin 8, Dublin Page 6: Found 20 listings
+Page 7/8
+Dublin 8, Dublin Page 7: Found 20 listings
+Page 8/8
+Dublin 8, Dublin Page 8: Found 1 listings
+💾 断点已保存（10/11 个区域，893 条）
+========== Dublin 9, Dublin ==========
+https://www.daft.ie/property-for-sale/dublin-9-dublin
+Property for Sale in Dublin 9, Dublin | Daft.ie
+Dublin 9, Dublin loaded.
+Current URL: https://www.daft.ie/property-for-sale/dublin-9-dublin
+Dublin 9, Dublin: __NEXT_DATA__ = 1
+Dublin 9, Dublin: Total pages: 7
+Dublin 9, Dublin Page 1: Found 20 listings
+Page 2/7
+Dublin 9, Dublin Page 2: Found 20 listings
+Page 3/7
+Dublin 9, Dublin Page 3: Found 20 listings
+Page 4/7
+Dublin 9, Dublin Page 4: Found 20 listings
+Page 5/7
+Dublin 9, Dublin Page 5: Found 20 listings
+Dublin 9, Dublin: Cooling down 10 seconds...
+Page 6/7
+Dublin 9, Dublin Page 6: Found 20 listings
+Page 7/7
+Dublin 9, Dublin Page 7: Found 9 listings
+💾 断点已保存（11/11 个区域，1009 条）
+✔ 结果检查通过：有数据区域 11/11，房源 1009 条
+✔ daft-sale-dublin1.json: 本轮覆盖 11/11 个区域（完整），写入 1009 条，保留未覆盖区域旧数据 0 条
 Area Statistics:
-Carlow (County): 36
-Cavan (County): 22
-Clare (County): 23
-Cork (County): 230
-Donegal (County): 31
-Galway (County): 140
-Kerry (County): 36
-Kildare (County): 116
-Kilkenny (County): 15
-Laois (County): 22
-Leitrim (County): 7
-Limerick (County): 78
-Longford (County): 10
-Louth (County): 59
-Mayo (County): 28
-Meath (County): 61
-Monaghan (County): 13
-Offaly (County): 10
-Roscommon (County): 22
-Sligo (County): 24
-Tipperary (County): 31
-Waterford (County): 43
-Westmeath (County): 40
-Wexford (County): 64
-Wicklow (County): 59
+Dublin 1, Dublin: 88
+Dublin 10, Dublin: 24
+Dublin 2, Dublin: 52
+Dublin 3, Dublin: 120
+Dublin 4, Dublin: 163
+Dublin 5, Dublin: 79
+Dublin 6, Dublin: 115
+Dublin 6W, Dublin: 49
+Dublin 7, Dublin: 130
+Dublin 8, Dublin: 141
+Dublin 9, Dublin: 129
 ========== Summary ==========
-Elapsed: 11m 46s
-Average: 9.67 sec/page
 
-Areas: 25
-Pages crawled: 73
+Elapsed: 8m 3s
+Average: 8.05 sec/page
+
+Areas: 11
+Pages crawled: 60
 Empty areas: 0
-Total listings: 1220
-Duplicates removed: 1
-Unique properties: 1219
-✔ Saved 1219 properties
-📄 data/daft/rent/daft-rent-ireland.json
-📄 /home/runner/work/tools/tools/data/daft/rent/crawl-summary.json
-✔ crawl-summary.json updated
+Total listings: 1090
+Duplicates removed: 81
+Unique properties: 1009
+✔ Saved 1009 properties
+📄 data/daft/sale/daft-sale-dublin1.json
+📄 /home/runner/work/tools/tools/data/daft/sale/crawl-summary-sale-dublin1.json
+✔ crawl-summary-sale-dublin1.json updated
 ✔ 断点已清除
 ✔ 整组完成：已写完成标记（后面几轮会自动跳过）
 All pages completed successfully.
